@@ -1,0 +1,9 @@
+{
+  "name": "urban-air-quality-monitor",
+  "version": "1.0.0",
+  "description": "Real-time urban air quality zone visualization with deck.gl polygon color mapping",
+  "scripts": {
+    "start": "npx serve src"
+  },
+  "license": "MIT"
+}

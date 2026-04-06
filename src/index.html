@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Air Quality Monitor</title>
+
+  <!-- deck.gl + MapLibre from CDN -->
+  <script src="https://unpkg.com/deck.gl@9.1.4/dist.min.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    #map { width: 100vw; height: 100vh; }
+
+    /* Tooltip — positioned by JS */
+    #tooltip {
+      display: none;
+      position: fixed;
+      pointer-events: none;
+      z-index: 10;
+      background: rgba(255,255,255,0.95);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 14px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    }
+
+    /* AQI Legend */
+    #legend {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      background: rgba(255,255,255,0.94);
+      border-radius: 8px;
+      padding: 14px 18px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+      z-index: 5;
+      font-size: 13px;
+    }
+    #legend h4 {
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #222;
+    }
+    .legend-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .legend-swatch {
+      width: 20px;
+      height: 14px;
+      border-radius: 3px;
+      margin-right: 8px;
+      border: 1px solid rgba(0,0,0,0.1);
+    }
+    .legend-label {
+      color: #444;
+    }
+
+    /* Header */
+    #header {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255,255,255,0.92);
+      border-radius: 8px;
+      padding: 10px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+      z-index: 5;
+      text-align: center;
+    }
+    #header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+    #header p {
+      font-size: 12px;
+      color: #666;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="tooltip"></div>
+
+  <div id="header">
+    <h1>Urban Air Quality Monitor</h1>
+    <p>Real-time AQI zone visualization &mdash; New York City</p>
+  </div>
+
+  <div id="legend">
+    <h4>Air Quality Index</h4>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(0,228,0);"></div>
+      <span class="legend-label">0–50 Good</span>
+    </div>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(255,255,0);"></div>
+      <span class="legend-label">51–100 Moderate</span>
+    </div>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(255,126,0);"></div>
+      <span class="legend-label">101–150 Sensitive Groups</span>
+    </div>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(255,0,0);"></div>
+      <span class="legend-label">151–200 Unhealthy</span>
+    </div>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(143,63,151);"></div>
+      <span class="legend-label">201–300 Very Unhealthy</span>
+    </div>
+    <div class="legend-row">
+      <div class="legend-swatch" style="background: rgb(126,0,35);"></div>
+      <span class="legend-label">301–500 Hazardous</span>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

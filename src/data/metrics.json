@@ -1,0 +1,17 @@
+[
+  { "zone_id": 1,  "aqi_value": 42,  "category": "Good" },
+  { "zone_id": 2,  "aqi_value": 38,  "category": "Good" },
+  { "zone_id": 3,  "aqi_value": 55,  "category": "Moderate" },
+  { "zone_id": 4,  "aqi_value": 78,  "category": "Moderate" },
+  { "zone_id": 5,  "aqi_value": 95,  "category": "Moderate" },
+  { "zone_id": 6,  "aqi_value": 132, "category": "Unhealthy for Sensitive Groups" },
+  { "zone_id": 7,  "aqi_value": 145, "category": "Unhealthy for Sensitive Groups" },
+  { "zone_id": 8,  "aqi_value": 58,  "category": "Moderate" },
+  { "zone_id": 9,  "aqi_value": 72,  "category": "Moderate" },
+  { "zone_id": 10, "aqi_value": 168, "category": "Unhealthy" },
+  { "zone_id": 11, "aqi_value": 180, "category": "Unhealthy" },
+  { "zone_id": 12, "aqi_value": 105, "category": "Unhealthy for Sensitive Groups" },
+  { "zone_id": 13, "aqi_value": 88,  "category": "Moderate" },
+  { "zone_id": 14, "aqi_value": 22,  "category": "Good" },
+  { "zone_id": 15, "aqi_value": 61,  "category": "Moderate" }
+]

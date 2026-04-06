@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 1, "zone_name": "Lower Manhattan" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.015, 40.700], [-74.000, 40.700], [-74.000, 40.710], [-74.015, 40.710], [-74.015, 40.700]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 2, "zone_name": "Tribeca" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.012, 40.715], [-74.000, 40.715], [-74.000, 40.722], [-74.012, 40.722], [-74.012, 40.715]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 3, "zone_name": "SoHo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.005, 40.720], [-73.995, 40.720], [-73.995, 40.728], [-74.005, 40.728], [-74.005, 40.720]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 4, "zone_name": "East Village" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.995, 40.722], [-73.980, 40.722], [-73.980, 40.732], [-73.995, 40.732], [-73.995, 40.722]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 5, "zone_name": "Chelsea" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.005, 40.738], [-73.990, 40.738], [-73.990, 40.750], [-74.005, 40.750], [-74.005, 40.738]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 6, "zone_name": "Midtown West" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.000, 40.750], [-73.985, 40.750], [-73.985, 40.762], [-74.000, 40.762], [-74.000, 40.750]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 7, "zone_name": "Midtown East" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.985, 40.750], [-73.968, 40.750], [-73.968, 40.762], [-73.985, 40.762], [-73.985, 40.750]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 8, "zone_name": "Upper West Side" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.990, 40.775], [-73.970, 40.775], [-73.970, 40.790], [-73.990, 40.790], [-73.990, 40.775]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 9, "zone_name": "Upper East Side" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.970, 40.762], [-73.950, 40.762], [-73.950, 40.778], [-73.970, 40.778], [-73.970, 40.762]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 10, "zone_name": "Harlem" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.960, 40.800], [-73.935, 40.800], [-73.935, 40.815], [-73.960, 40.815], [-73.960, 40.800]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 11, "zone_name": "Washington Heights" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.950, 40.835], [-73.930, 40.835], [-73.930, 40.855], [-73.950, 40.855], [-73.950, 40.835]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 12, "zone_name": "Williamsburg" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.968, 40.710], [-73.948, 40.710], [-73.948, 40.722], [-73.968, 40.722], [-73.968, 40.710]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 13, "zone_name": "Greenpoint" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.960, 40.725], [-73.940, 40.725], [-73.940, 40.740], [-73.960, 40.740], [-73.960, 40.725]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 14, "zone_name": "Long Island City" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.960, 40.742], [-73.935, 40.742], [-73.935, 40.758], [-73.960, 40.758], [-73.960, 40.742]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": 15, "zone_name": "Downtown Brooklyn" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.990, 40.685], [-73.975, 40.685], [-73.975, 40.698], [-73.990, 40.698], [-73.990, 40.685]]]
+      }
+    }
+  ]
+}
